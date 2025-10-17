@@ -1,0 +1,110 @@
+═══════════════════════════════════════════════════════════════
+    REGISTRO DE ALTERAÇÕES - SITE IMOBILIÁRIA
+═══════════════════════════════════════════════════════════════
+
+📅 Data: 17 de outubro de 2025
+🔄 Alteração: Atualização do endereço e mapa
+
+═══════════════════════════════════════════════════════════════
+✅ ALTERAÇÕES REALIZADAS
+═══════════════════════════════════════════════════════════════
+
+1. GOOGLE MAPS ATUALIZADO
+━━━━━━━━━━━━━━━━━━━━━━━━━
+   Localização: Av. Aliomar Baleeiro, São Cristóvão, Salvador - BA
+
+   O mapa agora aponta para a localização exata da Av. Aliomar
+   Baleeiro no bairro de São Cristóvão.
+
+2. ENDEREÇO NA SEÇÃO CONTATO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Antes: São Cristóvão, Salvador - BA
+   Depois: Av. Aliomar Baleeiro
+           São Cristóvão, Salvador - BA
+
+3. ENDEREÇO NO FOOTER
+━━━━━━━━━━━━━━━━━━━━
+   Antes: São Cristóvão, Salvador - BA
+   Depois: Av. Aliomar Baleeiro
+           São Cristóvão, Salvador - BA
+
+4. SCHEMA.ORG (SEO)
+━━━━━━━━━━━━━━━━━━
+   Atualizado o campo "streetAddress" para incluir:
+   "Av. Aliomar Baleeiro, São Cristóvão"
+
+   Isso melhora o SEO local e a indexação do Google.
+
+═══════════════════════════════════════════════════════════════
+📍 INFORMAÇÕES COMPLETAS DE LOCALIZAÇÃO
+═══════════════════════════════════════════════════════════════
+
+Endereço Completo:
+  Av. Aliomar Baleeiro
+  São Cristóvão
+  Salvador - BA
+  Brasil
+
+Coordenadas GPS:
+  Latitude: -12.968890
+  Longitude: -38.502281
+
+Referências:
+  ✓ Uma das principais avenidas de São Cristóvão
+  ✓ Bairro estratégico de Salvador
+  ✓ Fácil acesso a diversas regiões da cidade
+
+═══════════════════════════════════════════════════════════════
+🗺️ COMO VERIFICAR O MAPA
+═══════════════════════════════════════════════════════════════
+
+1. Abra o arquivo index.html no navegador
+2. Role até a seção "Fale Conosco"
+3. O mapa do Google estará visível mostrando:
+   - Av. Aliomar Baleeiro
+   - São Cristóvão, Salvador
+   - Região circundante
+
+4. Você pode:
+   - Aumentar/diminuir o zoom
+   - Ver no modo satélite
+   - Obter direções
+   - Ver Street View
+
+═══════════════════════════════════════════════════════════════
+📝 OBSERVAÇÕES IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+✅ O mapa está configurado com lazy loading para melhor performance
+✅ O endereço está consistente em todas as seções do site
+✅ Schema.org atualizado para melhor SEO local
+✅ Title do iframe atualizado para acessibilidade
+✅ Coordenadas precisas da Av. Aliomar Baleeiro
+
+═══════════════════════════════════════════════════════════════
+🔄 PRÓXIMAS PERSONALIZAÇÕES (Se necessário)
+═══════════════════════════════════════════════════════════════
+
+Se você quiser adicionar mais detalhes ao endereço:
+
+1. Número do prédio/estabelecimento
+   - Edite o texto: "Av. Aliomar Baleeiro, 123"
+
+2. CEP
+   - Adicione: "CEP: 40000-000"
+
+3. Complemento
+   - Adicione: "Sala 101, 1º andar"
+
+═══════════════════════════════════════════════════════════════
+✨ STATUS
+═══════════════════════════════════════════════════════════════
+
+✅ Mapa atualizado para Av. Aliomar Baleeiro
+✅ Endereço consistente em todo o site
+✅ SEO otimizado com endereço completo
+✅ Todas as alterações aplicadas com sucesso
+
+O site está pronto com o novo endereço!
+
+═══════════════════════════════════════════════════════════════

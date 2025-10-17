@@ -1,0 +1,36 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos do editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos temporários
+*.log
+*.tmp
+*.temp
+*~
+
+# Node modules (caso adicione npm futuramente)
+node_modules/
+package-lock.json
+
+# Arquivos de build
+dist/
+build/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.production
+
+# Cache
+.cache/
+
+# Arquivos do Claude Code
+.claude/
+.sitecaique/
